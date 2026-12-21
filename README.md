@@ -1,7 +1,7 @@
 # PRee$
 
-I build tools for things I wish worked differently.
+I spend a lot of time tweaking Windows.
+Sometimes that turns into a tool.
 
-Mostly small Windows apps and terminal tools.
-
-When I switch projects, I want to know which Codex account I’m about to use. That’s what [CodXS](https://github.com/PReeSny/CodXS) shows me before I open a session.
+Currently working on [CodXS](https://github.com/PReeSny/CodXS),
+a terminal workspace manager for Codex CLI.
