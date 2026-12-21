@@ -2,6 +2,6 @@
 
 I build tools for things I wish worked differently.
 
-I like lightweight desktop apps and terminal tools that I can adapt to the way I work.
+Mostly small Windows apps and terminal tools.
 
-I built [CodXS](https://github.com/PReeSny/CodXS) so I could switch between Codex accounts, check usage limits and open projects from one terminal on Windows.
+When I switch projects, I want to know which Codex account I’m about to use. That’s what [CodXS](https://github.com/PReeSny/CodXS) shows me before I open a session.
